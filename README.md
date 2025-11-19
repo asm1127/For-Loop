@@ -1,0 +1,2 @@
+# For-Loop
+Masalalar yechimi
